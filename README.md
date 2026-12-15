@@ -5,7 +5,7 @@
 
 This project used six months of mobile-money transaction history to predict customers who may experience liquidity stress within the next 30 days.
 
-The goal is to identify early behavioural indicators of potential financial hardship and support proactive customer assistance.
+*The goal is to identify early behavioural indicators of potential financial hardship and support proactive customer assistance.
 
 This is a supervised binary classification problem.
 
