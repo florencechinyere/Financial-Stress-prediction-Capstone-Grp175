@@ -1,7 +1,7 @@
 
 # Financial Stress Prediction Using Mobile Money Data
 
-## 1. Project Overview
+##1 Project Overview
 
 This project used six months of mobile-money transaction history to predict customers who may experience liquidity stress within the next 30 days.
 
