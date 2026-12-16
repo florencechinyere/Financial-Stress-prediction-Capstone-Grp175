@@ -165,6 +165,15 @@ The application will open in your browser.
 
 The project demonstrates how historical mobile-money behaviour can be used to estimate the probability of future liquidity stress.
 
+
+
 The final HistGradientBoosting model achieved a cross-validation Log Loss of 0.26477 and ROC-AUC of 0.89453.
 
 The Streamlit application makes the model accessible for interactive customer-level risk prediction.
+Team
+Group leader: Emmanuel Junior Emmanuel
+Team member: Obute  Florence Chinyere, Monsurat Olanike Akinleye
+
+
+Group 175 – We Learn, Build, and Grow Together.
+
