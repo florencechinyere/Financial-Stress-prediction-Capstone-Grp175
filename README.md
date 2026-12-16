@@ -1,5 +1,6 @@
 
-# Financial Stress Prediction Using Mobile Money Data
+
+Topic:  Financial Stress Prediction Using Mobile Money Data
 
 ##1 Project Overview
 
@@ -38,7 +39,7 @@ The dataset contains customer demographics, transaction activity, account balanc
 The project involved:
 
 - Data quality checks
-- Exploratory data analysis
+- Exploratorydata analysis
 - Distribution and outlier analysis
 - Categorical and numerical feature identification
 - Feature engineering
@@ -47,8 +48,7 @@ The project involved:
 Sixteen features were engineered across three groups:
 
 1. Balance behaviour
-2. Incoming and outgoing transaction behaviour
-3. Net cashflow behaviour
+2. Incoming and outgoing transaction behaviourashflow behaviour
 
 The engineered features capture changes between recent and historical customer activity.
 
